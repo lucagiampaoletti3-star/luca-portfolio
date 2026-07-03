@@ -333,6 +333,30 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .ccard small{font-family:'JBMono',monospace;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ww-soft);display:block}
 .ccard b{font-size:1rem;color:#fff;font-weight:600;margin-top:3px;display:block;word-break:break-word}
 
+/* ---------------- LEAD FORM ---------------- */
+.contact-form{background:var(--char-2);border:1px solid var(--char-3);border-radius:20px;padding:clamp(22px,3vw,30px);position:relative}
+.contact-form::before{content:"";position:absolute;top:0;left:24px;right:24px;height:3px;background:linear-gradient(90deg,var(--cobalt),var(--amber));border-radius:0 0 3px 3px}
+.form-head{font-family:'JBMono',monospace;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cobalt-lt);margin-bottom:18px;display:flex;align-items:center;gap:9px}
+.form-head b{color:#fff;font-weight:600}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:520px){.frow{grid-template-columns:1fr;gap:0}}
+.fgroup{display:flex;flex-direction:column;gap:7px;margin-bottom:14px;min-width:0}
+.fgroup label{font-family:'JBMono',monospace;font-size:.64rem;letter-spacing:.09em;text-transform:uppercase;color:var(--ww-soft)}
+.contact-form input,.contact-form select,.contact-form textarea{width:100%;background:var(--char);border:1px solid var(--char-3);border-radius:11px;padding:12px 13px;color:var(--warmwhite);font-family:'Hanken',sans-serif;font-size:.95rem;transition:border-color .2s,box-shadow .2s}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#6f675b}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline:none;border-color:var(--cobalt);box-shadow:0 0 0 3px rgba(42,68,228,.28)}
+.contact-form select{appearance:none;-webkit-appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238C9DFF' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;padding-right:34px}
+.contact-form option{color:#141210;background:#f3eee4}
+.contact-form textarea{resize:vertical;min-height:52px}
+.form-submit{width:100%;justify-content:center;margin-top:4px}
+.form-note{font-size:.74rem;color:var(--ww-soft);text-align:center;margin-top:12px}
+.hp{position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden}
+.lead-ok{background:var(--char-2);border:1px solid rgba(62,154,110,.5);border-radius:20px;padding:44px 28px;text-align:center}
+.lead-ok .ok-ic{width:54px;height:54px;border-radius:50%;background:var(--good);color:#fff;display:grid;place-items:center;font-size:1.7rem;margin:0 auto 16px;font-weight:700}
+.lead-ok h3{color:#fff;font-size:1.5rem;font-variation-settings:'opsz' 40}
+.lead-ok p{color:#c9c1b3;margin-top:8px;font-size:.98rem;line-height:1.5}
+.contact-in .contact-cards{margin-top:26px}
+
 /* ---------------- FOOTER ---------------- */
 .foot{background:var(--char);color:var(--ww-soft);border-top:1px solid var(--char-3);padding:30px 0}
 .foot-in{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,5vw,64px);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:'JBMono',monospace;font-size:.72rem;letter-spacing:.06em}
@@ -715,25 +739,55 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
     <div class="reveal">
       <span class="eyebrow">Contatto</span>
       <h2>Ogni giorno che aspetti<br>è <em>un cliente in meno</em>.</h2>
-      <p>Raccontami la tua azienda e cosa la sta frenando. Ti dico — gratis e senza giri di parole — come far crescere clienti e fatturato con marketing e AI. Poi decidi tu.</p>
-      <div class="contact-cta">
-        <a class="btn btn-primary" href="mailto:lucagiampaoletti3@gmail.com?subject=Voglio%20pi%C3%B9%20clienti&body=Ciao%20Luca%2C%20la%20mia%20attivit%C3%A0%20%C3%A8...%20e%20vorrei...">Scrivimi ora
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn-light" href="tel:+393930101798">Chiamami</a>
+      <p>Compila il form: in un minuto mi dici chi sei e com'è la tua azienda. Ti ricontatto io — gratis e senza impegno — con una strategia concreta per portarti più clienti.</p>
+      <div class="contact-cards">
+        <a class="ccard" href="mailto:Lucagiampaoletti3@gmail.com">
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg></span>
+          <span><small>Email</small><b>Lucagiampaoletti3@gmail.com</b></span>
+        </a>
+        <a class="ccard" href="tel:+393930101798">
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5c0 8.8 6.2 15 15 15 .9 0 1.4-.9 1-1.7l-1.5-3-3.2 1a11 11 0 0 1-5.6-5.6l1-3.2-3-1.5C6.9 3.6 6 4.1 6 5"/></svg></span>
+          <span><small>Telefono</small><b>+39 393 01 01 798</b></span>
+        </a>
       </div>
     </div>
-    <div class="contact-cards reveal" data-d="1">
-      <a class="ccard" href="mailto:lucagiampaoletti3@gmail.com">
-        <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg></span>
-        <span><small>Email</small><b>lucagiampaoletti3@gmail.com</b></span>
-      </a>
-      <a class="ccard" href="tel:+393930101798">
-        <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5c0 8.8 6.2 15 15 15 .9 0 1.4-.9 1-1.7l-1.5-3-3.2 1a11 11 0 0 1-5.6-5.6l1-3.2-3-1.5C6.9 3.6 6 4.1 6 5"/></svg></span>
-        <span><small>Telefono</small><b>+39 393 01 01 798</b></span>
-      </a>
-      <div class="ccard">
-        <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
-        <span><small>Sede</small><b>Roma, Italia · lavoro da remoto</b></span>
+
+    <div class="reveal" data-d="1">
+      <form class="contact-form" id="leadform" name="lead-funnel" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="lead-funnel">
+        <p class="hp"><label>Non compilare: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <div class="form-head"><b>Richiedi la tua analisi gratuita</b></div>
+        <div class="frow">
+          <div class="fgroup"><label for="f-nome">Nome e cognome *</label><input id="f-nome" name="nome" type="text" required autocomplete="name" placeholder="Mario Rossi"></div>
+          <div class="fgroup"><label for="f-azienda">Azienda</label><input id="f-azienda" name="azienda" type="text" autocomplete="organization" placeholder="Nome azienda"></div>
+        </div>
+        <div class="frow">
+          <div class="fgroup"><label for="f-tel">Cellulare *</label><input id="f-tel" name="cellulare" type="tel" required autocomplete="tel" placeholder="+39 333 000 0000"></div>
+          <div class="fgroup"><label for="f-email">Email *</label><input id="f-email" name="email" type="email" required autocomplete="email" placeholder="tu@azienda.it"></div>
+        </div>
+        <div class="frow">
+          <div class="fgroup"><label for="f-settore">Settore *</label>
+            <select id="f-settore" name="settore" required>
+              <option value="" disabled selected>Scegli…</option>
+              <option>E-commerce</option><option>Servizi</option><option>Commercio / Retail</option><option>Ristorazione</option><option>Salute &amp; benessere</option><option>Formazione</option><option>Produzione / Manifatturiero</option><option>Edilizia / Impianti</option><option>Studio professionale</option><option>Altro</option>
+            </select>
+          </div>
+          <div class="fgroup"><label for="f-dip">Dipendenti *</label>
+            <select id="f-dip" name="dipendenti" required>
+              <option value="" disabled selected>Scegli…</option>
+              <option>Solo io</option><option>2 – 5</option><option>6 – 10</option><option>11 – 25</option><option>26 – 50</option><option>Oltre 50</option>
+            </select>
+          </div>
+        </div>
+        <div class="fgroup"><label for="f-msg">Cosa vuoi far crescere? (facoltativo)</label><textarea id="f-msg" name="obiettivo" rows="2" placeholder="Es. più clienti, più appuntamenti per i commerciali…"></textarea></div>
+        <button type="submit" class="btn btn-primary form-submit">Voglio più clienti
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <p class="form-note">Ti ricontatto entro 24h al tuo numero. Niente spam.</p>
+      </form>
+      <div class="contact-form lead-ok" id="leadok" hidden>
+        <div class="ok-ic">✓</div>
+        <h3>Richiesta inviata!</h3>
+        <p>Grazie. Ti ricontatto entro 24 ore al numero che mi hai lasciato.</p>
       </div>
     </div>
   </div>
@@ -835,6 +889,32 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
       var io3=new IntersectionObserver(function(en){ en.forEach(function(e){ if(e.isIntersecting){ animateSpark(); io3.unobserve(e.target); } }); },{threshold:0.5});
       io3.observe(cv);
     } else { draw(1); }
+  }
+
+  /* lead form */
+  var lf = document.getElementById('leadform');
+  if(lf){
+    lf.addEventListener('submit', function(e){
+      e.preventDefault();
+      if(lf.checkValidity && !lf.checkValidity()){ lf.reportValidity(); return; }
+      var btn = lf.querySelector('.form-submit'); var orig = btn.innerHTML;
+      btn.disabled = true; btn.textContent = 'Invio in corso…';
+      var fd = new FormData(lf);
+      fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(fd).toString()})
+        .then(function(r){ if(!r.ok) throw 0; leadDone(); })
+        .catch(function(){ btn.disabled=false; btn.innerHTML=orig; window.location.href = leadMailto(fd); });
+    });
+  }
+  function leadDone(){
+    var f=document.getElementById('leadform'), ok=document.getElementById('leadok');
+    if(f) f.setAttribute('hidden','');
+    if(ok){ ok.removeAttribute('hidden'); try{ ok.scrollIntoView({behavior: rm?'auto':'smooth', block:'center'}); }catch(_){} }
+  }
+  function leadMailto(fd){
+    var g=function(k){ return (fd.get(k)||'').toString(); };
+    var s='Nuovo lead - '+g('nome')+(g('azienda')?' ('+g('azienda')+')':'');
+    var b=['Nome: '+g('nome'),'Azienda: '+g('azienda'),'Cellulare: '+g('cellulare'),'Email: '+g('email'),'Settore: '+g('settore'),'Dipendenti: '+g('dipendenti'),'','Obiettivo: '+g('obiettivo')].join('\n');
+    return 'mailto:Lucagiampaoletti3@gmail.com?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(b);
   }
 })();
 </script>
