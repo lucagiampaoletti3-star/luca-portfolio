@@ -1,7 +1,7 @@
-# Luca Giampaoletti — Portfolio Marketing & AI
+# Luca Giampaoletti — Portfolio Marketing & AI per le PMI
 
 Sito one-page (statico, self-contained) di Luca Giampaoletti.
-Marketing diretto, avatar digitali, automazioni AI, siti/app e advertising per professionisti e imprenditori.
+Marketing diretto, avatar digitali, automazioni AI, siti/app e advertising per le piccole e medie imprese (PMI).
 
 ## File
 - `index.html` — il sito (font e immagini incorporati, funziona da solo)
@@ -9,5 +9,5 @@ Marketing diretto, avatar digitali, automazioni AI, siti/app e advertising per p
 - `favicon.svg` — icona del sito
 
 ## Pubblicazione
-Qualsiasi host statico: GitHub Pages, Vercel, Netlify, Cloudflare Pages.
-Nessuna build necessaria: è tutto statico.
+Qualsiasi host statico: Vercel, Netlify, GitHub Pages, Cloudflare Pages.
+Nessuna build: è tutto statico. Basta servire index.html.
