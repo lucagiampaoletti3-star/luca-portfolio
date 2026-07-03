@@ -135,6 +135,19 @@ h1,h2,h3,h4{font-family:'Fraunces',serif;font-weight:600;letter-spacing:-.02em;l
 .strip-item::after{content:"◆";color:var(--cobalt-lt);font-size:.6rem}
 .strip-item b{color:var(--warmwhite);font-weight:500}
 
+/* ---------------- CLIENTI / SOCIAL PROOF ---------------- */
+.clients{background:var(--paper);border-bottom:1px solid var(--line);padding:clamp(40px,5vw,66px) 0}
+.clabel{display:flex;align-items:center;justify-content:center;gap:16px;text-align:center;font-family:'JBMono',monospace;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:clamp(26px,3vw,40px)}
+.clabel::before,.clabel::after{content:"";height:1px;width:clamp(20px,5vw,50px);background:var(--line)}
+.clabel b{color:var(--ink);font-weight:600}
+.logo-wall{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,2.6vw,34px) clamp(10px,2vw,22px);align-items:center}
+@media(max-width:720px){.logo-wall{grid-template-columns:repeat(2,1fr)}}
+.logo-cell{display:flex;align-items:center;justify-content:center;min-height:46px;padding:4px 6px;min-width:0}
+.logo-cell img{max-height:26px;width:auto;opacity:.5;transition:opacity .3s}
+.logo-cell:hover img{opacity:.85}
+.wm{font-family:'Hanken',sans-serif;font-weight:700;font-size:clamp(1.02rem,1.8vw,1.4rem);letter-spacing:-.015em;color:var(--ink);opacity:.44;transition:opacity .3s,transform .3s;white-space:nowrap;line-height:1}
+.logo-cell:hover .wm{opacity:.9;transform:translateY(-2px)}
+
 /* ---------------- SECTION HEADER ---------------- */
 .sec-head{max-width:var(--maxw);margin:0 auto}
 .sec-head h2{font-size:clamp(1.9rem,3.8vw,3rem);margin:16px 0 0;font-variation-settings:'opsz' 72}
@@ -427,6 +440,23 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
       <div class="chip-float cf-1"><b>10+</b><span>anni di<br>marketing</span></div>
       <div class="chip-float cf-2"><b class="am">8+</b><span>avatar AI<br>costruiti</span></div>
       <div class="chip-float cf-3"><b>5</b><span>nicchie<br>servite</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLIENTI / SOCIAL PROOF ============ -->
+<section class="clients" id="clienti">
+  <div class="wrap">
+    <div class="clabel reveal"><b>Brand con cui ho lavorato</b></div>
+    <div class="logo-wall">
+      <div class="logo-cell reveal" data-d="1"><span class="wm">Vodafone</span></div>
+      <div class="logo-cell reveal" data-d="1"><span class="wm">Sky</span></div>
+      <div class="logo-cell reveal" data-d="2"><span class="wm">Fastweb</span></div>
+      <div class="logo-cell reveal" data-d="2"><span class="wm">WindTre</span></div>
+      <div class="logo-cell reveal" data-d="3"><span class="wm">Anytime&nbsp;Fitness</span></div>
+      <div class="logo-cell reveal" data-d="3"><span class="wm">WashDog</span></div>
+      <div class="logo-cell reveal" data-d="4"><span class="wm">HeySuite</span></div>
+      <div class="logo-cell reveal" data-d="4"><span class="wm">Telefutura</span></div>
     </div>
   </div>
 </section>
