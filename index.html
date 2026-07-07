@@ -406,6 +406,20 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .testi-author b{display:block;font-size:.94rem;color:var(--ink);font-weight:600;line-height:1.2}
 .testi-author small{display:block;font-family:'JBMono',monospace;font-size:.64rem;letter-spacing:.04em;color:var(--ink-soft);text-transform:uppercase;margin-top:3px}
 
+/* ---------------- CASE STUDY (per sede) ---------------- */
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:clamp(34px,5vw,54px)}
+@media(max-width:820px){.case-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.case-grid{grid-template-columns:1fr}}
+.case-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 24px 22px;position:relative;overflow:hidden;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.case-card::before{content:"";position:absolute;top:0;left:0;width:34px;height:3px;background:var(--cobalt)}
+.case-card:nth-child(even)::before{background:var(--amber)}
+.case-card:hover{transform:translateY(-4px);box-shadow:0 24px 44px -28px rgba(20,18,16,.4)}
+.case-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.case-brand{font-family:'Fraunces',serif;font-weight:600;font-size:1.2rem;color:var(--ink);font-variation-settings:'opsz' 32}
+.case-loc{font-family:'JBMono',monospace;font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:var(--card-2);border:1px solid var(--line);padding:4px 10px;border-radius:100px;white-space:nowrap}
+.case-tag{display:inline-block;margin-top:13px;font-family:'JBMono',monospace;font-size:.64rem;letter-spacing:.04em;color:var(--cobalt);text-transform:uppercase}
+.case-out{margin-top:9px;font-size:.94rem;line-height:1.5;color:var(--ink-soft)}
+
 /* ---------------- FOOTER ---------------- */
 .foot{background:var(--char);color:var(--ww-soft);border-top:1px solid var(--char-3);padding:30px 0}
 .foot-in{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,5vw,64px);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:'JBMono',monospace;font-size:.72rem;letter-spacing:.06em}
@@ -845,39 +859,45 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
   </div>
 </section>
 
-<!-- ============ TESTIMONIANZE ============ -->
-<section class="section" id="testimonianze">
+<!-- ============ CASE STUDY (per sede) ============ -->
+<section class="section" id="casi">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow reveal"><i>08</i> Dicono di me</span>
-      <h2 class="reveal" data-d="1">Non credermi sulla parola.<br><em>Chiedi a loro.</em></h2>
-      <p class="lead reveal" data-d="2">Gli imprenditori che hanno lavorato con me raccontano cosa è cambiato per la loro azienda.</p>
+      <span class="eyebrow reveal"><i>08</i> Sul campo</span>
+      <h2 class="reveal" data-d="1">Clienti veri, <em>sede per sede.</em></h2>
+      <p class="lead reveal" data-d="2">Marketing diretto e lead generation per attività reali — dai club fitness agli hotel, fino ai negozi. Sempre con lo stesso obiettivo: portare clienti.</p>
     </div>
-    <div class="testi-grid">
-      <figure class="testi-card reveal" data-d="1">
-        <div class="stars" aria-hidden="true">★★★★★</div>
-        <blockquote>«[Frase reale del cliente — es. un risultato concreto: "in 4 mesi le richieste di preventivo sono raddoppiate".]»</blockquote>
-        <figcaption class="testi-author">
-          <span class="testi-avatar">NC</span>
-          <span><b>Nome Cognome</b><small>Titolare · Azienda</small></span>
-        </figcaption>
-      </figure>
-      <figure class="testi-card reveal" data-d="2">
-        <div class="stars" aria-hidden="true">★★★★★</div>
-        <blockquote>«[Frase reale del cliente — es. cosa lo ha colpito: "finalmente qualcuno che parla di numeri e porta clienti veri, non solo like".]»</blockquote>
-        <figcaption class="testi-author">
-          <span class="testi-avatar am">NC</span>
-          <span><b>Nome Cognome</b><small>CEO · Azienda</small></span>
-        </figcaption>
-      </figure>
-      <figure class="testi-card reveal" data-d="3">
-        <div class="stars" aria-hidden="true">★★★★★</div>
-        <blockquote>«[Frase reale del cliente — es. perché ti consiglierebbe: "concreto e veloce, ha capito la nostra azienda meglio di noi".]»</blockquote>
-        <figcaption class="testi-author">
-          <span class="testi-avatar">NC</span>
-          <span><b>Nome Cognome</b><small>Founder · Azienda</small></span>
-        </figcaption>
-      </figure>
+    <div class="case-grid">
+      <article class="case-card reveal" data-d="1">
+        <div class="case-top"><span class="case-brand">Anytime Fitness</span><span class="case-loc">Cagliari</span></div>
+        <span class="case-tag">Marketing diretto · Lead gen</span>
+        <p class="case-out">Lancio del club: nuovi iscritti fin dall'apertura, generati con campagne Meta.</p>
+      </article>
+      <article class="case-card reveal" data-d="2">
+        <div class="case-top"><span class="case-brand">Anytime Fitness</span><span class="case-loc">Tivoli</span></div>
+        <span class="case-tag">Marketing diretto · Lead gen</span>
+        <p class="case-out">Lancio del club: acquisizione iscritti con annunci a risposta diretta.</p>
+      </article>
+      <article class="case-card reveal" data-d="3">
+        <div class="case-top"><span class="case-brand">Anytime Fitness</span><span class="case-loc">Brescia</span></div>
+        <span class="case-tag">Marketing diretto · Lead gen</span>
+        <p class="case-out">Lancio del club: nuovi clienti generati a freddo sui social.</p>
+      </article>
+      <article class="case-card reveal" data-d="1">
+        <div class="case-top"><span class="case-brand">HeySuite</span><span class="case-loc">Marconi</span></div>
+        <span class="case-tag">Marketing diretto · Lead gen</span>
+        <p class="case-out">Lead gen per la struttura: più camere vendute, meno dipendenza dai portali.</p>
+      </article>
+      <article class="case-card reveal" data-d="2">
+        <div class="case-top"><span class="case-brand">HeySuite</span><span class="case-loc">Navona</span></div>
+        <span class="case-tag">Marketing diretto · Lead gen</span>
+        <p class="case-out">Lead gen per la struttura: prenotazioni dirette e camere piene.</p>
+      </article>
+      <article class="case-card reveal" data-d="3">
+        <div class="case-top"><span class="case-brand">Telefutura</span><span class="case-loc">Rete negozi</span></div>
+        <span class="case-tag">Marketing diretto · Lead gen</span>
+        <p class="case-out">Lead gen: nuovi abbonamenti sottoscritti e clienti portati in negozio.</p>
+      </article>
     </div>
   </div>
 </section>
