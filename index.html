@@ -270,6 +270,26 @@ h1,h2,h3,h4{font-family:'Fraunces',serif;font-weight:600;letter-spacing:-.02em;l
 .spark-wrap .st b{display:block;font-family:'Fraunces',serif;font-size:1.4rem;color:#fff;letter-spacing:-.01em;margin-top:6px;text-transform:none;letter-spacing:0}
 .spark-wrap canvas{flex:1;min-width:180px;height:56px;max-width:520px}
 
+/* ---------------- RISULTATI ---------------- */
+.result-feat{background:var(--char-2);border:1px solid var(--char-3);border-radius:20px;padding:clamp(22px,3vw,28px);margin-top:clamp(34px,5vw,50px);position:relative;overflow:hidden}
+.result-feat::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--cobalt),var(--amber))}
+.rf-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.rf-brand{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(1.4rem,2.4vw,1.95rem);color:#fff;display:block;font-variation-settings:'opsz' 40}
+.rf-sub{font-family:'JBMono',monospace;font-size:.7rem;letter-spacing:.06em;color:var(--ww-soft);text-transform:uppercase;display:block;margin-top:7px}
+.rf-tag{font-family:'JBMono',monospace;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-lt);background:rgba(240,168,85,.1);border:1px solid rgba(240,168,85,.28);padding:7px 13px;border-radius:100px;white-space:nowrap}
+.rf-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+@media(max-width:640px){.rf-stats{grid-template-columns:1fr}}
+.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+@media(max-width:760px){.result-grid{grid-template-columns:1fr}}
+.result-card{background:var(--char-2);border:1px solid var(--char-3);border-radius:16px;padding:22px 22px 20px;transition:transform .3s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.result-card:hover{transform:translateY(-4px);border-color:var(--cobalt)}
+.rc-brand{font-family:'Fraunces',serif;font-weight:600;font-size:1.25rem;color:#fff;display:block;font-variation-settings:'opsz' 32}
+.rc-big{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(2.2rem,4.5vw,3rem);color:var(--cobalt-lt);display:block;line-height:1;margin:14px 0 8px;font-variation-settings:'opsz' 72}
+.rc-big i{font-style:normal;color:var(--amber-lt)}
+.rc-lbl{font-size:.86rem;color:#d8d1c4;display:block;line-height:1.35}
+.rc-note{font-family:'JBMono',monospace;font-size:.64rem;letter-spacing:.03em;color:var(--ww-soft);margin-top:12px;padding-top:12px;border-top:1px solid var(--char-3)}
+.result-disc{font-size:.74rem;color:var(--ww-soft);margin-top:24px;text-align:center;opacity:.85}
+
 /* ---------------- CALCULATOR ---------------- */
 .calc-sec .sec-head{margin-bottom:clamp(30px,5vw,48px)}
 .calc{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -34px rgba(20,18,16,.4)}
@@ -425,6 +445,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
     <nav class="nav-links" aria-label="Navigazione">
       <a href="#servizi">Servizi</a>
       <a href="#ai">AI in azione</a>
+      <a href="#risultati">Risultati</a>
       <a href="#progetti">Progetti</a>
       <a href="#metodo">Metodo</a>
       <a class="btn btn-primary nav-cta" href="#contatto">Scrivimi</a>
@@ -762,11 +783,57 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
   </div>
 </section>
 
+<!-- ============ RISULTATI ============ -->
+<section class="section ai" id="risultati">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow reveal"><i>06</i> Risultati reali</span>
+      <h2 class="reveal" data-d="1">Non promesse.<br><em>Soldi in cassa.</em></h2>
+      <p class="lead reveal" data-d="2">Lead generation su Meta e Google per i brand con cui ho lavorato. Numeri veri, incassi veri — non like.</p>
+    </div>
+
+    <div class="result-feat reveal" data-d="1">
+      <div class="rf-head">
+        <div><span class="rf-brand">Anytime Fitness</span><span class="rf-sub">Lancio nuovi club · Cagliari · Brescia · Tivoli</span></div>
+        <span class="rf-tag">Meta Ads · Lead Gen</span>
+      </div>
+      <div class="rf-stats">
+        <div class="metric"><b>€500K<i>+</i></b><span>di incassi al lancio, per ogni club aperto</span></div>
+        <div class="metric am"><b>4.000<i>+</i></b><span>lead generati, con conversioni alte</span></div>
+        <div class="metric"><b>3</b><span>club seguiti dall'apertura</span></div>
+      </div>
+    </div>
+
+    <div class="result-grid">
+      <div class="result-card reveal" data-d="1">
+        <span class="rc-brand">WashDog</span>
+        <b class="rc-big">€20K<i>+</i></b>
+        <span class="rc-lbl">generati al mese con la lead gen</span>
+        <p class="rc-note">1.200+ lead da form · reach 500K+ · Meta Ads</p>
+      </div>
+      <div class="result-card reveal" data-d="2">
+        <span class="rc-brand">Vodafone</span>
+        <b class="rc-big">€20K<i>+</i></b>
+        <span class="rc-lbl">generati al mese con la lead gen</span>
+        <p class="rc-note">Acquisizione clienti a freddo sui social</p>
+      </div>
+      <div class="result-card reveal" data-d="3">
+        <span class="rc-brand">Sky</span>
+        <b class="rc-big">€20K<i>+</i></b>
+        <span class="rc-lbl">generati al mese con la lead gen</span>
+        <p class="rc-note">Conversioni costanti nel tempo</p>
+      </div>
+    </div>
+
+    <p class="result-disc">Risultati reali ottenuti per i clienti. I numeri variano in base a mercato, offerta e budget.</p>
+  </div>
+</section>
+
 <!-- ============ METODO ============ -->
 <section class="section" id="metodo" style="background:var(--paper-2)">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow reveal"><i>06</i> Come lavoro</span>
+      <span class="eyebrow reveal"><i>07</i> Come lavoro</span>
       <h2 class="reveal" data-d="1">Un metodo semplice, in <em>quattro mosse</em>.</h2>
     </div>
     <div class="method-grid">
@@ -782,7 +849,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 <section class="section" id="testimonianze">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow reveal"><i>07</i> Dicono di me</span>
+      <span class="eyebrow reveal"><i>08</i> Dicono di me</span>
       <h2 class="reveal" data-d="1">Non credermi sulla parola.<br><em>Chiedi a loro.</em></h2>
       <p class="lead reveal" data-d="2">Gli imprenditori che hanno lavorato con me raccontano cosa è cambiato per la loro azienda.</p>
     </div>
